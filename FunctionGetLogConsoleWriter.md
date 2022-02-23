@@ -1,4 +1,5 @@
 Unit: [ujachLogAuto](ujachLogAuto)
+
 Declaration: ```function GetLogConsoleWriter: TjachLogToConsole;```
 
 # GetLogConsoleWriter function
