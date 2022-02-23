@@ -7,7 +7,9 @@ You can use Git/Github and SubVersion clients to maintain the link to the online
 
 This guide will use the ```c:\source\lib\jachLog``` as the root path for the library, you can use any path available for your system.
 
-In a Delphi project, configure the _search path_ in the project options, so the compilers can find the library, adding the ```.\src``` folder to it, for example: [![Project options with the library source path added](https://i.imgur.com/vtg2Ujem.png)](https://imgur.com/vtg2Uje).
+In a Delphi project, configure the _search path_ in the project options, so the compilers can find the library, adding the ```.\src``` folder to it, for example: 
+
+[![Project options with the library source path added](https://i.imgur.com/vtg2Ujem.png)](https://imgur.com/vtg2Uje).
 
 If you plan to use the library in different projects, you can also configure the IDE to allow the compilers find the library for all projects you open in your machine. In your IDE go to _Tools_/_Options_/_Library_ and add ```;c:\source\lib\jachLog\src``` at the end of the _Library Path_ field for the desired platforms (32-bit Windows and 64-bit Windows are supported in v2.0).
 
