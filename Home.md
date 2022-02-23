@@ -1,21 +1,34 @@
-jachLog is a pure pascal, flexible, extensible and lightweight library to add advanced logging capabilities to your Delphi applications. 
+**jachLog** is a pure pascal, flexible, extensible and lightweight library to add advanced logging capabilities to your Delphi applications. 
 
-The library supports multithreaded applications and can be itself multithreaded, which helps minimize the impact it have on the performance of mission critical applications.
+The library supports multithreaded applications and can be itself multithreaded, which helps minimize the impact it have on the performance of mission critical software.
+
+As for now, only Windows is supported, Android and Linux support is comming soon.
+It can be used in Desktop, console and server applications.
 
 The main logging class provide methods to add log records in a simple, yet powerful manner.
 
+# How to use the library
+
 To learn how to use the library, read:
 
-* [Get started](GetStartedWithJachLog) page. 
-* [Log levels and filter by level](LogLevels) - Learn about the standard meaning of the [Severity levels](SeverityLevels)
-* [Topics and filter by level by topic](LogTopics)
-* [Debug verbosity](DebugVerbosity)
-* [Multiple log destinations](MultipleLogDestinations)
-* Performance
-  * [Caching log messages](CachingLogMessages)
-  * [Writing to destinations using multiple threads](MultiThreadedWriters)
+* Basic logging:
+  * [Get started](GetStartedWithJachLog) page. 
+  * Simplifying everything, use the ujachLog unit
+  * [Log levels and filter by level](LogLevels) - Learn about the standard meaning of the [Severity levels](SeverityLevels)
+* Advanced:
+  * Limiting the log output:
+    * [Topics and filter by level by topic](LogTopics)
+    * [Debug verbosity](DebugVerbosity)
+  * [Multiple log destinations](MultipleLogDestinations)
+  * Manually creating and configuring the logging object and destinationsTaking control of all aspects of the log, getting rid of the ujachLogAuto unit
+  * [Multiple, independent logs in the same application](MultipleLogs)
+  * Performance
+    * [Caching log messages](CachingLogMessages)
+    * [Writing to destinations using multiple threads](MultiThreadedWriters)
 
-Here you'll find documentation for the units and classes:
+# Documentation:
+
+## Units and classes
 
 * [ujachLogMgr](ujachLogMgr)
   * [TjachLog](TjachLog)
@@ -38,8 +51,9 @@ Here you'll find documentation for the units and classes:
   * [function GetLogDiskWriter](FunctionGetLogDiskWriter)
   * [function GetLogConsoleWriter](FunctionGetLogConsoleWriter)
 
-Demos:
+## Demos:
 
+# Further reading
 
-Recomended topics:
+Recommended topics:
 * [Severity levels](SeverityLevels)
