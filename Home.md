@@ -13,14 +13,14 @@ To learn how to use the library, read:
 
 * Basic logging:
   * [Get started](GetStartedWithJachLog) page. 
-  * Simplifying everything, use the [ujachLog](ujachLog) unit
+  * Simplifying everything, use the [ujachLogAuto](ujachLogAuto) unit
   * [Log levels and filter by level](LogLevels) - Learn about the standard meaning of the [Severity levels](SeverityLevels)
 * Advanced:
   * Limiting the log output:
     * [Topics and filter by level by topic](LogTopics)
     * [Debug verbosity](DebugVerbosity)
   * [Multiple log destinations](MultipleLogDestinations)
-  * Manually creating and configuring the logging object and destinationsTaking control of all aspects of the log, getting rid of the ujachLogAuto unit
+  * Manually creating and configuring the logging object and destinationsTaking control of all aspects of the log, [getting rid of the ujachLogAuto unit](noUjachLogAuto)
   * [Multiple, independent logs in the same application](MultipleLogs)
   * Performance
     * [Caching log messages](CachingLogMessages)
