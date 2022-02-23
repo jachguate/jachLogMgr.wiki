@@ -1,3 +1,5 @@
+# jachLog
+
 **jachLog** is a pure pascal, flexible, extensible and lightweight library to add advanced logging capabilities to your Delphi applications. 
 
 The library supports multithreaded applications and can be itself multithreaded, which helps minimize the impact it have on the performance of mission critical software.
