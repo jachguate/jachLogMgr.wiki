@@ -1,8 +1,10 @@
 # unit ujachLogMgr
 
-This unit contains the logger class: [```TjachLog```] and you better include this unit in the ```uses``` clause of any unit where you invoke a `LogX` method. 
+## TjachLog class
 
-This is needed for the compiler to correctly expand hte inlined routines.
+This unit contains the logger class: [```TjachLog```](TjachLog) and you better include this unit in the ```uses``` clause of any unit where you invoke a `LogX` method. 
+
+This is needed for the compiler to correctly expand the inlined routines.
 
 This unit declares various of its routines as ```inline``` to avoid the call cost that usually occurs between the different flavors of each one (this allows to keep the implementation of the class simple and consistent).
 
@@ -24,3 +26,8 @@ If you don't include the unit, the compilation process will generate Hints like 
 In that case, the program will work as expected, but a LogX routine may call other LogX routines to perform its work.
 
 If you're like me and want a clean compilation, just add a ```uses ujachLogMgr``` to the offending unit.
+
+## Other classes declared in the unit
+
+  * [TjachLogWriteCoordinatorThread](TjachLogWriteCoordinatorThread)
+  * [TjachLogWriterThread](TjachLogWriterThread)
