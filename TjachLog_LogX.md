@@ -53,6 +53,8 @@ On the other hand, if you have a complex application where different topics are 
 
 ```  jachLog.LogInfo(LTOPIC_AUTOMATION, 'Process is starting');```
 
+For more information and examples read about [log topics](LogTopics)
+
 ### Simple message vs formatted message
 
 There are some places where you just want to log a simple constant message:
