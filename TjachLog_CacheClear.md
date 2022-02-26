@@ -2,7 +2,7 @@ Class: [TjachLog](TjachLog)
 
 Declaration: ```procedure CacheClear;```
 
-# TjachLog.CacheClear
+# TjachLog.CacheClear Method
 
 Invoke this method to discard any cached log entries. 
 
