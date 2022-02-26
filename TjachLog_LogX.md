@@ -20,6 +20,7 @@ There's no method called ```LogXXXX```, but the methods that start with ```Log``
 
 This topic applies to these different methods:
 
+* [Log](TjachLog_Log)
 * [LogAlert](TjachLog_LogAlert)
 * [LogCritical](TjachLog_LogCritical)
 * [LogDebug](TjachLog_LogDebug)
@@ -32,7 +33,7 @@ This topic applies to these different methods:
 
 ## Why all different methods?
 
-The methods are provided for a simple and flexible usage of the class and only differs on the severity level of the logged message. Thus, a call to the [LogAlert](TjachLog_LogAlert) method will register a log entry with ```lsAlert``` severity level, while a [LogError](TjachLog_LogError) call will register an entry with ```lsError``` severity level.
+The different methods are kind of syntactic sugar, provided for a simple and flexible usage of the class and only differs on the severity level of the logged message. Thus, a call to the [LogAlert](TjachLog_LogAlert) method will register a log entry with ```lsAlert``` severity level, while a [LogError](TjachLog_LogError) call will register an entry with ```lsError``` severity level.
 
 If you prefer, you can directly call the [Log method](TjachLog_Log) where you can pass the severity as a parameter.
 
