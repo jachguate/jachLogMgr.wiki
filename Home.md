@@ -19,6 +19,7 @@ To learn how to use the library, read:
   * Learn how to use the [logging methods](TjachLog_LogX).
   * [Log levels and filter by level](LogLevels) - Learn about the standard meaning of the [Severity levels](SeverityLevels).
 * Advanced:
+  * [Log message indentation](LogMessageIndentation)
   * Limiting the log output:
     * [Topics and filter by level by topic](LogTopics).
     * [Debug verbosity](DebugVerbosity).
