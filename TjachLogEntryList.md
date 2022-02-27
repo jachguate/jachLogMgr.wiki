@@ -1,13 +1,9 @@
-* unit: [x](x)
-* declaration: ```= class```
-* inherits from: TObject
+unit: [ujachLogClasses](ujachLogClasses)
 
-# class
+declaration: ```TjachLogEntryList = class(TList<IjachLogEntry>)```
 
-This is a placeholder for the actual documentation. It will be added soon.
+inherits from: TList (generic)
 
-# Methods
+# TjachLogEntryList interface
 
-# Properties
-
-# Usage
+This is an internal class and there's no current public documentation. Please fill an issue report if you find problems with the interface or class implementing it or contact the author if you want to extend it or to contribute/request new features to it.
