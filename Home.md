@@ -57,6 +57,8 @@ To learn how to use the library, read:
 
 ## Demos:
 
+The library comes with a set of demo programs aimed to show you how to use it. Read the [Demos](Demos) section to learn about them.
+
 # Further reading
 
 Recommended topics:
