@@ -22,7 +22,7 @@ If you're an advanced user, you may want to [create and configure all by hand](n
 ## Start coding the logs
 
 Add the ```ujachLogAuto``` and ```ujachLogMgr``` to the uses clause of any unit where you want to write a Log message. 
-Invoke the ```LogXXXX``` methods of the log object to add entries to the Log.
+Invoke the any of the [Log methods](TjachLog_LogX) of the log object to add entries to the Log.
 
 Take a look at the following example:
 
