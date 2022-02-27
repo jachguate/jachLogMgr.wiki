@@ -1,6 +1,8 @@
-* unit: [ujachLogMgr](ujachLogMgr)
-* declaration: ```TjachLog = class```
-* inherits from: TObject
+Unit: [ujachLogMgr](ujachLogMgr)
+
+Declaration: ```TjachLog = class```
+
+Inherits from: TObject
 
 # TjachLog class
 
