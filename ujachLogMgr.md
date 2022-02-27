@@ -2,7 +2,7 @@
 
 ## TjachLog class
 
-This unit contains the logger class: [```TjachLog```](TjachLog) and you better include this unit in the ```uses``` clause of any unit where you invoke a `LogX` method. 
+This unit contains the logger class: [```TjachLog```](TjachLog) and you better include this unit in the ```uses``` clause of any unit where you invoke any of the [Log methods](TjachLog_LogX). 
 
 This is needed for the compiler to correctly expand the inlined routines.
 
@@ -23,7 +23,7 @@ If you don't include the unit, the compilation process will generate Hints like 
 [dcc32 Hint] Unit3.pas(49): H2443 Inline function 'TjachLog.LogInfo' has not been expanded because unit 'ujachLogMgr' is not specified in USES list
 ```
 
-In that case, the program will work as expected, but a LogX routine may call other LogX routines to perform its work.
+In that case, the program will work as expected, but a [log method](TjachLog_LogX) routine may call other [log method](TjachLog_LogX) to perform its work.
 
 If you're like me and want a clean compilation, just add a ```uses ujachLogMgr``` to the offending unit.
 
