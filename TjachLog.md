@@ -6,6 +6,8 @@
 
 This is the logger class. You have to create at least one instance of this class in order to make entries to the log. You can use the [ujachLogAuto](ujachLogAuto) unit to avoid manually creating the class. If you're new to the library, read the [get started guide](GetStartedWithJachLog) to learn how to integrate the library into your project and start logging events in 5 minutes.
 
+You can also read about the [Log methods](TjachLog_LogX) provided by this class.
+
 # Methods
 
 * [CacheClear](TjachLog_CacheClear)
@@ -33,9 +35,3 @@ This is the logger class. You have to create at least one instance of this class
 * [LogLevel](TjachLog_LogLevel)
 * [TopicName](TjachLog_TopicName)
 * [UseSeparateThreadToWrite](TjachLog_UseSeparateThreadToWrite)
-
-# Usage
-
-
-* [](TjachLog_)
-* [](TjachLog_)
