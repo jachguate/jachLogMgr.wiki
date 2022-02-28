@@ -1,6 +1,10 @@
 The library comes with a comprehensible set of demo applications that show you how to use its different features and how to use it in different types of applications.
 
-The demos are located in the ```Demos``` folder and organized as follows:
+The demos are located in the ```Demos``` folder. When you want to execute a Demo, open it in your Delphi IDE, compile and execute (except dll's, windows, services, and the like).
+
+Each demo consists on a project file (dpr) and one or many pas/dfm files.
+
+There are different folders organized in a category/demo fashion, the available demos are the following (by folder name).
 
 # AppType
 
