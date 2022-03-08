@@ -1,4 +1,4 @@
-unit: [ujachLogClasses](ujachLogClasses)
+unit: [ujachLogMgr](ujachLogMgr)
 
 declaration: ```TjachLogEntryList = class(TList<IjachLogEntry>)```
 
