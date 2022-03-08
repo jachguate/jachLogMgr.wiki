@@ -26,9 +26,9 @@ Invoke the any of the [Log methods](TjachLog_LogX) of the log object to add entr
 
 Take a look at the following example:
 
-```lang-pascal
+```pascal
 uses
-  ujachLogAuto, ujachLogClasses;
+  ujachLogMgr, ujachLogAuto;
 
 {$R *.dfm}
 
