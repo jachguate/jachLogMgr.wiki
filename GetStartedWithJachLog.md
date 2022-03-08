@@ -57,3 +57,8 @@ begin
   end;
 end;
 ```
+
+## Learn with the demo applications
+
+Explore the available [demo applications](Demos) as they show how to integrate the library, how it works and how to code to take advantage of it's characteristics.
+
