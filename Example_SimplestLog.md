@@ -4,7 +4,7 @@ This is an example on how easy is to to start adding log entries to your program
 
 # Code
 
-```lang-pascal
+```pascal
 uses
   ujachLogMgr, ujachLogAuto;
 
