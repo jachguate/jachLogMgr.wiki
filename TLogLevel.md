@@ -1,4 +1,4 @@
-unit: [ujachLogClasses](ujachLogClasses)
+unit: [ujachLogMgr](ujachLogMgr)
 
 declaration: ```TLogLevel = (llOff, llEmergency, llAlert, llCritical, llError, llWarning, llNotice, llInfo, llDebug, llAll);```
 
