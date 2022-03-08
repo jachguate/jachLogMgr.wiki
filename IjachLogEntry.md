@@ -1,4 +1,4 @@
-unit: [ujachLogClasses](ujachLogClasses)
+unit: [ujachLogMgr](ujachLogMgr)
 
 declaration: ```IjachLogEntry = interface(IUnknown)```
 
