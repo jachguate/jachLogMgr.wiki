@@ -6,7 +6,7 @@ This is an example on how easy is to to start adding log entries to your program
 
 ```lang-pascal
 uses
-  ujachLogAuto, ujachLogClasses;
+  ujachLogMgr, ujachLogAuto;
 
 {$R *.dfm}
 
