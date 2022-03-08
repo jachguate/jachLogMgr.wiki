@@ -1,4 +1,4 @@
-This is a test to make a diagram.
+This is a test to make a diagram:
 
 ```mermaid
 graph TD;
@@ -8,3 +8,4 @@ graph TD;
     C-->D;
 ```
 
+And this is not working, of course.
