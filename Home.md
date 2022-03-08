@@ -34,11 +34,10 @@ To learn how to use the library, read:
 
 ## Units and classes
 
+* [ujachLogAuto](ujachLogAuto)
+  * [function GetLogDiskWriter](FunctionGetLogDiskWriter)
+  * [function GetLogConsoleWriter](FunctionGetLogConsoleWriter)
 * [ujachLogMgr](ujachLogMgr)
-  * [TjachLog](TjachLog)
-  * [TjachLogWriteCoordinatorThread](TjachLogWriteCoordinatorThread)
-  * [TjachLogWriterThread](TjachLogWriterThread)
-* [ujachLogClasses](ujachLogClasses)
   * [TjachLogTopicIndex](TjachLogTopicIndex)
   * [TLogSeverity](TLogSeverity)
   * [TLogLevel](TLogLevel)
@@ -46,14 +45,14 @@ To learn how to use the library, read:
   * [TjachLogEntryList](TjachLogEntryList)
   * [TjachLogWriter](TjachLogWriter)
   * [TLogCache](TLogCache)
-* [ujachLogToDisk](ujachLogToDisk)
-  * [TjachLogToDisk](TjachLogToDisk)
+  * [TjachLog](TjachLog)
+  * [TjachLogWriteCoordinatorThread](TjachLogWriteCoordinatorThread)
+  * [TjachLogWriterThread](TjachLogWriterThread)
+  * [jachLog global variable](jachLogVariable)
 * [ujachLogToConsole](ujachLogToConsole)
   * [TjachLogToConsole](TjachLogToConsole)
-* [ujachLogAuto](ujachLogAuto)
-  * [jachLog global variable](jachLogVariable)
-  * [function GetLogDiskWriter](FunctionGetLogDiskWriter)
-  * [function GetLogConsoleWriter](FunctionGetLogConsoleWriter)
+* [ujachLogToDisk](ujachLogToDisk)
+  * [TjachLogToDisk](TjachLogToDisk)
 
 ## Demos:
 
