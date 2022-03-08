@@ -1,4 +1,4 @@
-unit: [ujachLogClasses](ujachLogClasses)
+unit: [ujachLogMgr](ujachLogMgr)
 
 declaration: ```TjachLogTopicIndex = 0..63;```
 
