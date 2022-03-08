@@ -1,4 +1,4 @@
-unit: [ujachLogClasses](ujachLogClasses)
+unit: [ujachLogMgr](ujachLogMgr)
 
 declaration: ```TLogSeverity = (lsEmergency, lsAlert, lsCritical, lsError, lsWarning, lsNotice, lsInfo, lsDebug);```
 
