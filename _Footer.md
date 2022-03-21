@@ -1,1 +1,1 @@
-[get started](https://github.com/jachguate/jachLogMgr/wiki/GetStartedWithJachLog) — [multiple log destinations](https://github.com/jachguate/jachLogMgr/wiki/MultipleLogDestinations) — [blog](https://jachguateit.wordpress.com/tag/jachlog/)
+[get started](https://github.com/jachguate/jachLogMgr/wiki/GetStartedWithJachLog) — [multiple log destinations](https://github.com/jachguate/jachLogMgr/wiki/MultipleLogDestinations) — [units and classes](https://github.com/jachguate/jachLogMgr/wiki#units-and-classes) — [blog](https://jachguateit.wordpress.com/tag/jachlog/)
