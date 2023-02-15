@@ -15,6 +15,7 @@ You can also read about the [Log methods](TjachLog_LogX) provided by this class.
 * [CacheClear](TjachLog_CacheClear)
 * [DecIndent](TjachLog_DecIndent)
 * [GetIndentSpaces](TjachLog_GetIndentSpaces)
+* [GetRegisteredWriters](TjachLog_GetRegisteredWriters)
 * [IncIndent](TjachLog_IncIndent)
 * [Log](TjachLog_Log)
 * [LogAlert](TjachLog_LogAlert)
